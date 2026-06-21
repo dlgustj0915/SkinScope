@@ -1,0 +1,10 @@
+- 설치방법
+	- 가상환경
+		- conda create -n skinscope python=3.10 -y
+		- conda activate skinscope
+	- PyTorch 설치 - 마지막 cuda 버젼 맞추기, 버젼 확인방법 - nvidia-smi
+		- pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+	- 기타 라이브러리 설치
+		- cd "D:\10_대용량 데이터\안면부 피부질환 이미지 합성 데이터\SkinScope\python_validation"
+		- pip install -r requirements.txt
+	- 

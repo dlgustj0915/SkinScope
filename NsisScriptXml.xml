@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<NsisScriptXml xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CompanyName>Jidam</CompanyName>
+  <UseBackup>false</UseBackup>
+  <DotNetVersion>NotUsed</DotNetVersion>
+  <UseSaveSetupScript>false</UseSaveSetupScript>
+  <UseSavePatchScript>false</UseSavePatchScript>
+</NsisScriptXml>

@@ -1,0 +1,212 @@
+[
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image1.jpg",
+    "output": "outputs_pt\\image1_pred.jpg",
+    "inference_ms": 798.93,
+    "detections": [
+      {
+        "class": "Chicken Skin",
+        "confidence": 0.8744,
+        "bbox": [
+          479,
+          0,
+          1279,
+          853
+        ],
+        "severity": "경증",
+        "care": "모공각화증으로 의학적으로 무해, 미온수 샤워 후 보습제 도포, 요소·살리실산 함유 각질 완화제 사용, 강한 마찰 회피",
+        "hospital": "미용적 개선 원할 시 피부과 상담"
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image2.jpeg",
+    "output": "outputs_pt\\image2_pred.jpg",
+    "inference_ms": 13.93,
+    "detections": [
+      {
+        "class": "Ringworm",
+        "confidence": 0.824,
+        "bbox": [
+          45,
+          3,
+          202,
+          171
+        ],
+        "severity": "경증",
+        "care": "진균(곰팡이) 감염, 환부 청결·건조 유지, 의류·수건·침구 분리 세탁, OTC 항진균 크림 2주 이상 도포",
+        "hospital": "2주 이상 호전 없거나 두피·손톱 침범 시 피부과 권장"
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image3.jpg",
+    "output": "outputs_pt\\image3_pred.jpg",
+    "inference_ms": 69.22,
+    "detections": [
+      {
+        "class": "Leprosy",
+        "confidence": 0.8525,
+        "bbox": [
+          225,
+          51,
+          297,
+          144
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.8016,
+        "bbox": [
+          172,
+          228,
+          316,
+          350
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7708,
+        "bbox": [
+          409,
+          184,
+          544,
+          318
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7654,
+        "bbox": [
+          52,
+          42,
+          180,
+          162
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7526,
+        "bbox": [
+          258,
+          161,
+          304,
+          213
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.661,
+        "bbox": [
+          126,
+          167,
+          207,
+          231
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.589,
+        "bbox": [
+          304,
+          181,
+          354,
+          239
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5627,
+        "bbox": [
+          358,
+          2,
+          531,
+          152
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.516,
+        "bbox": [
+          55,
+          168,
+          111,
+          228
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5083,
+        "bbox": [
+          66,
+          247,
+          167,
+          349
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5073,
+        "bbox": [
+          409,
+          2,
+          529,
+          149
+        ],
+        "severity": "중증",
+        "care": "법정감염병으로 자가 치료 절대 금지, 병변·신경 증상(감각 저하) 사진 기록, 가족 접촉자 함께 검진 권장",
+        "hospital": "즉시 피부과·감염내과 진료 필수"
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image4.jpg",
+    "output": "outputs_pt\\image4_pred.jpg",
+    "inference_ms": 15.86,
+    "detections": [
+      {
+        "class": "Warts",
+        "confidence": 0.722,
+        "bbox": [
+          355,
+          236,
+          550,
+          460
+        ],
+        "severity": "경증",
+        "care": "HPV 감염, 병변 만지지 말기, 면도기·수건 등 개인용품 분리, 습한 환경 회피",
+        "hospital": "2주 이상 지속·확산 또는 통증 시 피부과 권장"
+      }
+    ]
+  }
+]

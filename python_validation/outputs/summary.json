@@ -1,0 +1,264 @@
+[
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image1.jpg",
+    "output": "outputs\\image1_pred.jpg",
+    "inference_ms": 682.36,
+    "detections": [
+      {
+        "class": "Chicken Skin",
+        "confidence": 0.8744,
+        "bbox": [
+          479,
+          0,
+          1279,
+          853
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image2.jpeg",
+    "output": "outputs\\image2_pred.jpg",
+    "inference_ms": 11.84,
+    "detections": [
+      {
+        "class": "Ringworm",
+        "confidence": 0.824,
+        "bbox": [
+          45,
+          3,
+          202,
+          171
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image3.jpg",
+    "output": "outputs\\image3_pred.jpg",
+    "inference_ms": 60.63,
+    "detections": [
+      {
+        "class": "Leprosy",
+        "confidence": 0.8525,
+        "bbox": [
+          225,
+          51,
+          297,
+          144
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.8016,
+        "bbox": [
+          172,
+          228,
+          316,
+          350
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7708,
+        "bbox": [
+          409,
+          184,
+          544,
+          318
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7654,
+        "bbox": [
+          52,
+          42,
+          180,
+          162
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.7526,
+        "bbox": [
+          258,
+          161,
+          304,
+          213
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.661,
+        "bbox": [
+          126,
+          167,
+          207,
+          231
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.589,
+        "bbox": [
+          304,
+          181,
+          354,
+          239
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5627,
+        "bbox": [
+          358,
+          2,
+          531,
+          152
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.516,
+        "bbox": [
+          55,
+          168,
+          111,
+          228
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5083,
+        "bbox": [
+          66,
+          247,
+          167,
+          349
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.5073,
+        "bbox": [
+          409,
+          2,
+          529,
+          149
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.4281,
+        "bbox": [
+          128,
+          1,
+          257,
+          40
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.3576,
+        "bbox": [
+          0,
+          118,
+          45,
+          227
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.3459,
+        "bbox": [
+          106,
+          0,
+          271,
+          52
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      },
+      {
+        "class": "Leprosy",
+        "confidence": 0.3419,
+        "bbox": [
+          362,
+          63,
+          418,
+          130
+        ],
+        "severity": "",
+        "care": "",
+        "hospital": ""
+      }
+    ]
+  },
+  {
+    "image": "D:\\10_대용량 데이터\\안면부 피부질환 이미지 합성 데이터\\SkinScope\\models_external\\predict\\image4.jpg",
+    "output": "outputs\\image4_pred.jpg",
+    "inference_ms": 13.9,
+    "detections": [
+      {
+        "class": "Warts",
+        "confidence": 0.722,
+        "bbox": [
+          355,
+          236,
+          550,
+          460
+        ],
+        "severity": "경증",
+        "care": "병변 만지지 말기, 면도기 등 개인용품 분리",
+        "hospital": "2주 이상 지속·확산 시 피부과 권장"
+      }
+    ]
+  }
+]
